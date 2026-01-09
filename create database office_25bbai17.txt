@@ -1,0 +1,11 @@
+create database office;
+use office;
+create table office(emp_id varchar(30),emp_name varchar(50),emp_desig varchar(50),emp_age int);
+insert into office(emp_id,emp_name,emp_desig,emp_age)values(1000,'Ramu','Security',48),(1001,'Jacob','HR',28),(1002,'Meera','GM',25),(1003,'Mithili','Asst manager',31),(1004,'Alice','Marketing manager',36),(1005,'Amal','staff',23);
+select * from office;
+update office set emp_name='Amal',emp_age=23 where emp_id=1005;
+select * from office;
+delete from office where emp_id=1000;
+delete from office where emp_age=25; 
+alter table office add emp_dept varchar(20),add emp_location varchar(25);
+select * from office;  
